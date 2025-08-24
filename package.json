@@ -1,0 +1,33 @@
+{
+    "name": "hPy-LLMCLI",
+    "version": "1.0.0",
+    "description": "A MicroPython LLM client with coding tools support",
+    "author": "hPy-LLMCLI Team",
+    "license": "MIT",
+    "homepage": "https://github.com/your-repo/hPy-LLMCLI",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/your-repo/hPy-LLMCLI.git"
+    },
+    "keywords": ["micropython", "llm", "openai", "coding", "tools"],
+    "dependencies": [
+        "pyyaml",
+        "logging"
+    ],
+    "micropython": {
+        "version": ">=1.24.0"
+    },
+    "urls": [
+        ["lib/hPy-LLMCLI/entry.py", "github:your-repo/hPy-LLMCLI/lib/hPy-LLMCLI/entry.py"],
+        ["lib/hPy-LLMCLI/llm_client.py", "github:your-repo/hPy-LLMCLI/lib/hPy-LLMCLI/llm_client.py"],
+        ["lib/hPy-LLMCLI/tool_manage.py", "github:your-repo/hPy-LLMCLI/lib/hPy-LLMCLI/tool_manage.py"],
+        ["lib/hPy-LLMCLI/config.py", "github:your-repo/hPy-LLMCLI/lib/hPy-LLMCLI/config.py"],
+        ["lib/hPy-LLMCLI/logger.py", "github:your-repo/hPy-LLMCLI/lib/hPy-LLMCLI/logger.py"],
+        ["lib/hPy-LLMCLI/tools/file_operations.py", "github:your-repo/hPy-LLMCLI/lib/hPy-LLMCLI/tools/file_operations.py"],
+        ["lib/hPy-LLMCLI/tools/code_execution.py", "github:your-repo/hPy-LLMCLI/lib/hPy-LLMCLI/tools/code_execution.py"],
+        ["lib/hPy-LLMCLI/tools/directory_listing.py", "github:your-repo/hPy-LLMCLI/lib/hPy-LLMCLI/tools/directory_listing.py"],
+        ["lib/hPy-LLMCLI/tools/text_processing.py", "github:your-repo/hPy-LLMCLI/lib/hPy-LLMCLI/tools/text_processing.py"],
+        ["main.py", "github:your-repo/hPy-LLMCLI/main.py"],
+        ["config.yaml", "github:your-repo/hPy-LLMCLI/config.yaml"]
+    ]
+}

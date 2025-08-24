@@ -1,0 +1,58 @@
+# hPy-LLMCLI 配置文件
+# MicroPython LLM 客户端配置
+
+llm:
+  # LLM API 配置
+  api_base: 
+  api_key: 
+  model:
+  max_tokens: 2048
+  temperature: 0
+  timeout: 30
+  
+  # 流式响应设置
+  stream: true
+  
+  # 重试设置  
+  max_retries: 3
+  retry_delay: 1
+
+tools:
+  # 工具配置
+  enabled: true
+  
+  # 工具目录路径
+  tools_dir: "lib/hPy-LLMCLI/tools"
+  
+  # 启用的工具列表 (空列表表示启用所有)
+  enabled_tools: []
+  
+  # 禁用的工具列表
+  disabled_tools: []
+  
+  # 工具执行超时时间 (秒)
+  execution_timeout: 10
+
+logging:
+  # 日志配置
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  
+  # 日志输出目标
+  console: true
+  file: false
+  
+  # 日志文件路径 (当 file: true 时)
+  log_file: "hPy-LLMCLI.log"
+  
+  # 日志格式
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+system:
+  # 系统配置
+  encoding: "utf-8"
+  
+  # 工作目录
+  work_dir: "."
+  
+  # 最大文件大小 (KB)
+  max_file_size: 1024
